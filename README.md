@@ -64,6 +64,11 @@ Cleaned 960 days of my own Samsung Health data and built an interactive dashboar
 
 
 #### 🤖 Machine Learning
+
+**[Late or On Time? Train Delay Prediction](https://github.com/Om4143/late-or-on-time)** · Python · DuckDB · scikit-learn · Streamlit · 🚀 [Live app](https://late-or-on-time.streamlit.app)
+
+Analysed ~105,000 train arrivals at Frankfurt Hbf from Deutsche Bahn's open data and built two models: one that predicts the risk of a delay at booking, one that updates it while the train is on its way. Final project at WBS CODING SCHOOL, with a journey-planner style app in English and German.
+> **Result:** delays build up during the day (1 in 5 trains late at 5 am, 1 in 2 at 4 pm); with the delay at the last stop, the model separates late from on-time trains very reliably (ROC-AUC 0.95).
  
 **[Playlist Clustering for a Music Startup](https://github.com/Om4143/moosic-playlist-clustering)** · Python · scikit-learn · Spotify API
 
