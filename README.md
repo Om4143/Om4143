@@ -75,6 +75,10 @@ Analysed ~105,000 train arrivals at Frankfurt Hbf from Deutsche Bahn's open data
 Grouped 5,000+ Spotify songs into 34 playlists (50–250 songs each) with PowerTransformer, PCA and K-Means, then posted them to Spotify.
 > **Result:** good first drafts in seconds, but an expert is still needed: the audio features capture a song's mood, not its genre.
 
+**[House Price Classification: Comparing 7 Models](https://github.com/Om4143/housing-price-classification)** · Python · Pandas · scikit-learn
+
+Predicted whether a house is expensive from 79 features (only ~15% of houses are expensive, so the classes are imbalanced). I built one preprocessing pipeline with ordinal and one-hot encoding, then tuned 7 models with GridSearchCV and stratified 5-fold cross-validation.
+> **Result:** SVM and HistGradientBoosting did best (97% accuracy on held-out data), compared with 92% for a single decision tree. Random Forest scored 100% on the training data, a sign of overfitting.
 
 #### ⚙️ Data Engineering
 
